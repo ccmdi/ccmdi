@@ -35,10 +35,10 @@ i try to build cool stuff
 <h3><img src="https://ccmdi.com/icons/rust.svg" width="20" height="20"> Rust</h3>
 
  - ☆ [![Map Making App](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec&width=108&height=12&lines=Map%20Making%20App%3A)](https://github.com/ccmdi/mma) A local-first, high-performance, and feature-rich map editor for Google Street View.
+ - ![vali-rs](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec80&width=58&height=12&lines=vali-rs%3A) A Rust port of Vali, the GeoGuessr map generator, which runs approximately 6x faster.
  - ![jsonsift](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec80&width=65&height=12&lines=jsonsift%3A) A SIMD JSON parser for the browser that reads only the fields you ask for, up to 6x faster than JSON.parse and ahead of simdjson compiled to WebAssembly in 43 of 44 benchmarks.
  - [![tty](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec&width=29&height=12&lines=tty%3A)](https://github.com/ccmdi/tty) Natural language to shell commands, instantly (via Groq)
  - ![umdl](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec80&width=36&height=12&lines=umdl%3A) Universal music downloader; map a song name to download streams
- - ![vali-rs](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec80&width=58&height=12&lines=vali-rs%3A) A Rust port of Vali, the GeoGuessr map generator, which runs approximately 6x faster.
  - [![Firefox tabs host](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec&width=130&height=12&lines=Firefox%20tabs%20host%3A)](https://github.com/ccmdi/ff-tabs-host) Native messaging host for Firefox tabs over TCP.
 
 <h3><img src="https://ccmdi.com/icons/c-sharp.svg" width="20" height="20"> C#</h3>
