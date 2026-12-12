@@ -12,7 +12,7 @@ i try to build cool stuff
  - [![Obsidian components](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec&width=144&height=12&lines=Obsidian%20components%3A)](https://github.com/ccmdi/obsidian-components) Reusable widgets plugin for Obsidian.
  - [![Obsidian Map+](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec&width=101&height=12&lines=Obsidian%20Map%2B%3A)](https://github.com/ccmdi/obsidian-map-plus) A performant and customizable map inside Obsidian Bases.
  - [![Obsidian Smart Link Formatter](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec&width=216&height=12&lines=Obsidian%20Smart%20Link%20Formatter%3A)](https://github.com/ccmdi/smart-link-formatter) A plugin for Obsidian that automatically formats pasted links with metadata, with explicit support for YouTube.
- - [![Relay](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec&width=43&height=12&lines=Relay%3A)](https://github.com/ccmdi/obsidian-relay) Obsidian vault broadcasting; push and pull subsets of your vault to and from remote sources.
+ - ![Relay](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec80&width=43&height=12&lines=Relay%3A) Obsidian vault broadcasting; push and pull subsets of your vault to and from remote sources.
 </details>
 
 <h3><img src="https://ccmdi.com/icons/python.svg" width="20" height="20"> Python</h3>
