@@ -48,4 +48,4 @@ i try to build cool stuff
  - [![webdle](https://readme-typing-svg-ccmdi.vercel.app?center=false&vCenter=true&font=Fira+Code&weight=700&size=12&duration=1&pause=999999&color=7992ec&width=50&height=12&lines=webdle%3A)](https://webdle.dev) Wordle for frontend, with AI orchestration for question generation.
 
 
-...and 19 more on [ccmdi.com](https://ccmdi.com)!
+...and 20 more on [ccmdi.com](https://ccmdi.com)!
